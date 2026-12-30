@@ -1,0 +1,5 @@
+{
+  exe = "/programs/mediaplayer/main.lua",
+  title = "Media Player",
+  background = true,
+}
