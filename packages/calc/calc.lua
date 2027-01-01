@@ -1,11 +1,11 @@
 args = { ... }
 
-local function printUsage() {
+local function printUsage() 
     print("Usage:")
     print("Calc <number> <type of math> <number>")
     print("type of math is + / * - %")
     print("Example: calc 1 + 1")
-}
+end
 -- Print Ussage
 if args[3] == nil then 
     printUsage()
